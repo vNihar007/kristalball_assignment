@@ -1,0 +1,42 @@
+{
+  "compilerOptions": {
+    /* Output Settings */
+    "outDir": "./dist",
+    "rootDir": ".",
+
+    /* Language and Module Support */
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "typeRoots": ["./node_modules/@types"],
+
+    /* Module Features */
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true,
+    "resolveJsonModule": true,
+
+    /* Type Checking */
+    "strict": true,
+    "skipLibCheck": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    /* Debugging */
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+    
+    /* Paths */
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+
+    /* Environment Types */
+    "types": ["node"]
+  },
+  "include": ["src/**/*.ts", "drizzle.config.ts"],
+  "exclude": ["node_modules", "dist"]
+}
